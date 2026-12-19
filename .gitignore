@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+
+# Secrets & API keys (important for Phase 3 ADK!)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
